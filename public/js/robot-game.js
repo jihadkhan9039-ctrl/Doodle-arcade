@@ -20,8 +20,8 @@ function l1(){stage.innerHTML='<h2>Level 1 · Human Check</h2><label class="chk"
 function l2(){var names=Object.keys(CATS),t=pick(names),oth=names.filter(function(n){return n!==t});
  var good=shuffle(CATS[t]).slice(0,3+rnd(2)),bad=shuffle(oth.reduce(function(a,n){return a.concat(CATS[n])},[])).slice(0,9-good.length);
  var cells=shuffle(good.map(function(e){return{e:e,ok:1}}).concat(bad.map(function(e){return{e:e,ok:0}})));
- stage.innerHTML='<h2>Level 2 · Image Selection</h2><p>Select all <b>'+t+'</b>.</p><div class="imgs" id="g"></div><button class="btn" id="go">Verify</button>';
- cells.forEach(function(c){var b=document.createElement("button");b.textContent=c.e;b.setAttribute("aria-pressed","false");b.onclick=function(){c.s=!c.s;b.classList.toggle("sel",c.s);b.setAttribute("aria-pressed",c.s)};c.b=b;$("g").appendChild(b)});
+ stage.innerHTML='<div class="captcha-head"><span class="captcha-badge">VISUAL CHALLENGE 02</span><h2>Select every tile with</h2><div class="target-chip">'+({animals:"🐾 Animals",vehicles:"🚘 Vehicles",fruits:"🍓 Fruits"}[t])+'</div><p>Tap all matching pictures. Some tiles may look similar!</p></div><div class="imgs photo-grid" id="g"></div><div class="captcha-foot"><span>▦ 3 × 3 image grid</span><button class="btn" id="go">Confirm selection ✓</button></div>';
+ cells.forEach(function(c,i){var b=document.createElement("button");b.className="photo-tile tile-"+t;b.type="button";b.setAttribute("aria-label","Picture tile "+(i+1));b.setAttribute("aria-pressed","false");b.innerHTML='<span class="photo-scene">'+c.e+'</span><span class="tile-index">'+(i+1)+'</span><span class="tile-check">✓</span>';b.onclick=function(){c.s=!c.s;b.classList.toggle("sel",c.s);b.setAttribute("aria-pressed",String(!!c.s))};c.b=b;$("g").appendChild(b)});
  $("go").onclick=function(){if(cells.every(function(c){return !!c.s===!!c.ok}))pass();else{wrong("Not quite. Check every picture and try again.");cells.forEach(function(c){c.s=false;c.b.classList.remove("sel")})}}}
 function l3(){var CH="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",code="";
  stage.innerHTML='<h2>Level 3 · Text Check</h2><p>Type the characters you see.</p><canvas id="cv" width="280" height="90"></canvas><div class="row"><input id="ans" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Captcha text"><button class="btn ghost" id="rf" aria-label="New image">↻</button></div><button class="btn" id="go">Verify</button>';
@@ -46,15 +46,21 @@ var LV=[l1,l2,l3,l4,l5];
 function next(){say("");if(S.level>=TOTAL)return finish();hud();LV[S.level]()}
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function card(){var cv=$("card"),c=cv.getContext("2d"),W=720,H=960,m=S.mistakes,h=pct(m),F="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
- var g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#1b2250");g.addColorStop(1,"#0b0e18");c.fillStyle=g;c.fillRect(0,0,W,H);
- c.strokeStyle="#3d4a78";c.lineWidth=4;rr(c,24,24,W-48,H-48,28);c.stroke();c.textAlign="center";
- c.fillStyle="#9fb0ff";c.font="700 26px "+F;c.fillText("DOODLE ARCADE",W/2,96);var pn=playerName();
- c.fillStyle="#fff";c.font="800 56px "+F;c.fillText("I'M NOT A ROBOT",W/2,172);
- var gg=c.createLinearGradient(0,250,0,430);gg.addColorStop(0,"#7c8cff");gg.addColorStop(1,"#5eead4");c.fillStyle=gg;c.font="900 190px "+F;c.fillText(h+"%",W/2,430);
- c.fillStyle="#e5e9ff";c.font="700 42px "+F;c.fillText("HUMAN",W/2,492);c.fillStyle="#9fb0ff";c.font="600 32px "+F;c.fillText(LABEL[Math.min(m,5)],W/2,544);
- c.fillStyle="#fbbf24";c.font="700 40px "+F;c.fillText("🤖 Robot: "+(100-h)+"%",W/2,632);
- c.fillStyle="#e5e9ff";c.font="600 32px "+F;c.fillText("Mistakes: "+m,W/2,706);c.fillStyle="#4ade80";c.fillText("✓ Verification complete",W/2,764);
- c.fillStyle="#9aa3bd";c.font="600 26px monospace";c.fillText("Result ID: "+S.id,W/2,840);if(pn){c.fillStyle="#e5e9ff";c.font="700 30px "+F;c.fillText("Player: "+pn,W/2,806)}c.fillStyle="#9aa3bd";c.font="500 20px "+F;c.fillText("Entertainment score only. Not a real test of humanity.",W/2,894)}
+ var g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#ff6b6b");g.addColorStop(.48,"#7c5cff");g.addColorStop(1,"#23c9a8");c.fillStyle=g;c.fillRect(0,0,W,H);
+ for(var i=0;i<22;i++){c.fillStyle="rgba(255,255,255,.10)";c.beginPath();c.arc(rnd(W),rnd(H),10+rnd(45),0,Math.PI*2);c.fill()}
+ c.fillStyle="#fff";rr(c,24,24,W-48,H-48,34);c.fill();c.strokeStyle="#29263b";c.lineWidth=7;rr(c,24,24,W-48,H-48,34);c.stroke();c.textAlign="center";var pn=playerName();
+ c.fillStyle="#29263b";c.font="900 30px "+F;c.fillText("DOODLE ARCADE",W/2,90);
+ c.fillStyle="#29263b";c.font="900 54px "+F;c.fillText("HUMAN CHECK",W/2,166);
+ c.fillStyle="#6f6879";c.font="700 25px "+F;c.fillText("YOUR PLAYER RESULT",W/2,220);
+ c.fillStyle="#fff2bf";rr(c,70,260,580,260,28);c.fill();c.strokeStyle="#29263b";c.lineWidth=5;rr(c,70,260,580,260,28);c.stroke();
+ var gg=c.createLinearGradient(0,280,W,470);gg.addColorStop(0,"#ff8a4c");gg.addColorStop(.5,"#ffcf4a");gg.addColorStop(1,"#30c9a7");c.fillStyle=gg;c.font="950 190px "+F;c.fillText(h+"%",W/2,455);
+ c.fillStyle="#29263b";c.font="900 42px "+F;c.fillText(LABEL[Math.min(m,5)],W/2,590);
+ c.fillStyle="#29263b";c.font="800 34px "+F;c.fillText("Robot level: "+(100-h)+"%",W/2,665);
+ c.fillStyle="#29263b";c.font="700 30px "+F;c.fillText("Mistakes: "+m+" / 5",W/2,725);
+ c.fillStyle="#21845e";c.font="800 32px "+F;c.fillText("CHALLENGE COMPLETE",W/2,790);
+ if(pn){c.fillStyle="#29263b";c.font="700 28px "+F;c.fillText("Player: "+pn,W/2,840)}
+ c.fillStyle="#6f6879";c.font="600 19px "+F;c.fillText("Result ID: "+S.id,W/2,880);c.font="500 18px "+F;c.fillText("For fun only · Not a real identity check",W/2,914)}
+
 function finish(){S.done=true;S.id=S.id||"NAR-"+Math.random().toString(36).slice(2,8).toUpperCase();save();
  if(!S.sent){S.sent=1;save();trackEvent("captcha_complete","not-a-robot",{mistakes:S.mistakes,result_id:S.id})}
  $("rs").textContent=pct(S.mistakes)+"% Human · "+(100-pct(S.mistakes))+"% Robot";card();show("result")}
