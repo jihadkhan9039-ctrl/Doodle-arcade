@@ -58,3 +58,29 @@ input[type=range]{width:100%;height:44px;margin-top:10px}
 #arena{width:100%;background:var(--bg2);border:1px solid var(--line)}
 #log{text-align:left;color:var(--mut);font-size:14px;max-height:140px;overflow:auto;padding-left:20px}
 [hidden]{display:none!important}
+
+
+/* Doodle Crash-inspired playful arcade landing theme */
+:root{--bg:#fff9ec;--bg2:#fff1d4;--card:#fff;--line:#eadfca;--tx:#29263b;--mut:#777084;--ac:#ffb72e;--ac2:#ff6b55;--bad:#e85b61;--ok:#3b9d72}
+body{background:#fff9ec;color:var(--tx)}
+header.site{background:#fff9ecef;border-bottom:2px solid #29263b;backdrop-filter:blur(12px)}
+.logo{font-size:23px;letter-spacing:-1px}.logo span{color:#f06452}
+nav.main a{color:#706a79}nav.main a:hover,nav.main a.on{background:#ffe3a4;color:#29263b}
+.hero{padding:74px 0 48px;position:relative}
+.hero h1{font-size:clamp(42px,8vw,78px);letter-spacing:-3px;font-weight:950}
+.hero h1 em{background:none;color:#f06452;-webkit-text-stroke:1px #29263b;text-shadow:3px 4px 0 #ffd36e}
+.hero p{color:#6f6879;font-size:17px}
+.btn{background:#ffd34e;color:#29263b;border:2px solid #29263b;border-radius:16px;box-shadow:0 5px 0 #29263b;padding:12px 27px}
+.btn:hover{transform:translateY(-2px)}
+section.blk{padding:30px 0 40px}
+section.blk h2{font-size:30px;letter-spacing:-1px}
+.card{background:#fff;border:2px solid #29263b;border-radius:20px;box-shadow:0 5px 0 #29263b;padding:20px}
+.card:hover{border-color:#f06452;transform:translateY(-3px)}
+.card:nth-child(3n+1){background:#fff0e8}.card:nth-child(3n+2){background:#eaf5ff}.card:nth-child(3n){background:#fff4c9}
+.ico{font-size:43px}.pill{color:#29263b;background:#ffe18a;border:1px solid #29263b}
+.stat{background:#fff;border:2px solid #29263b;box-shadow:0 4px 0 #29263b;border-radius:17px}
+.stat b{color:#ed6552}
+.note{background:#fff4d9;color:#625b6d;border:1px solid #ead9ad}
+footer.site{border-top:2px dashed #dfd1b7;color:#777084}
+.panel{background:#fff;border:2px solid #29263b;box-shadow:0 5px 0 #29263b}
+@media(max-width:700px){.hero{padding:48px 0 30px}.hero h1{letter-spacing:-2px}.grid{grid-template-columns:1fr}}
