@@ -611,3 +611,51 @@ footer{
  .unit canvas{width:33px;height:33px}
  .actions{padding:3px}
 }
+
+
+/* Larger, immersive battlefield and touch-friendly controls */
+#gamePage{min-height:100dvh;height:100dvh;height:100svh}
+#field{flex:1 1 auto;min-height:180px}
+.playerBar{flex:0 0 auto;padding:3px 8px!important}
+.playerBar input{padding:5px 10px!important;min-height:32px}
+.drawer{flex:0 0 auto;padding:4px 9px max(6px,env(safe-area-inset-bottom))}
+#palette{padding:5px 3px 3px;gap:7px}
+.unit{flex-basis:68px;height:69px;border-radius:14px}
+.unit canvas{width:44px;height:44px}
+.tools{right:9px;top:9px;gap:7px}
+.tools .icon{width:44px;height:44px;border-radius:14px;box-shadow:0 3px 0 #ded9e7}
+.actions{padding:7px 10px;gap:12px}
+#start{min-width:170px;min-height:46px}
+#expand{background:#fff8dc;border-color:#eadca4}
+#gamePage:fullscreen{width:100vw;height:100dvh;background:white}
+#gamePage:fullscreen .gameHeader,
+#gamePage:fullscreen .playerBar{display:none!important}
+#gamePage:fullscreen .score{padding:5px}
+#gamePage:fullscreen #field{min-height:0}
+#gamePage:fullscreen .drawer{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+#gamePage:fullscreen .unit{height:65px}
+#gamePage:fullscreen .unit canvas{width:42px;height:42px}
+#gamePage:fullscreen .actions{padding:5px}
+@media(max-width:600px){
+ .gameHeader{padding:7px 10px}
+ .gameHeader .brand{font-size:21px}
+ .score{gap:7px;padding:5px;font-size:12px}
+ .score>div{padding:6px 9px;gap:5px}
+ .tools .icon{width:40px;height:40px}
+ .drawer{padding-left:6px;padding-right:6px}
+ .unit{flex-basis:64px;height:65px}
+ #info{font-size:10px}
+}
+@media(max-height:600px){
+ .gameHeader{padding:4px 8px}
+ .gameHeader .brand{font-size:18px}
+ .score{padding:3px}
+ .playerBar{display:none}
+ .drawer{padding:2px 6px}
+ #tabs button{padding:5px 2px}
+ #palette{padding:3px}
+ .unit{height:53px;flex-basis:60px}
+ .unit canvas{width:34px;height:34px}
+ .actions{padding:3px}
+ #start{min-height:38px;padding:6px 18px}
+}
