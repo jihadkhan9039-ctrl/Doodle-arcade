@@ -131,3 +131,31 @@ footer.site{border-top:2px dashed #dfd1b7;color:#777084}
 .home-bottom h2{font-size:clamp(27px,4vw,39px);margin:10px 0 0;letter-spacing:-1px}.home-bottom p{margin:2px 0 0;color:#6f6879}
 .home-page footer.site{border-top:2px dashed #dfd5c3;color:#777084}
 @media(max-width:650px){.home-page .home-hero{padding-top:38px}.home-hero h1{letter-spacing:-3px}.battle-art{min-height:150px;gap:7px;padding:14px 7px;border-radius:23px}.battle-team{padding:12px 3px;border-radius:17px}.battle-vs{flex-basis:43px;width:43px;height:43px;font-size:15px}.home-bottom{flex-direction:column;text-align:center}.home-page .grid{grid-template-columns:1fr}}
+
+/* Homepage rebuilt around the actual Doodle Wars cartoon game aesthetic */
+.home-page{background:#fffcf2;color:#292538}
+.home-page header.site{background:#fffcf2ed;border-bottom:2px solid #292538}
+.home-page .logo{font-size:24px;font-weight:1000;letter-spacing:-1.5px;color:#292538}.home-page .logo span{color:#f6535b}
+.home-page nav.main a{color:#777084}.home-page nav.main a:hover,.home-page nav.main a.on{background:#ffe5a0;color:#292538}
+.dw-hero{text-align:center;padding:36px 0 35px;overflow:hidden}
+.dw-tag{display:inline-block;padding:8px 16px;background:#e2f5d0;border:2px solid #292538;border-radius:30px;font-size:11px;font-weight:1000;letter-spacing:1.4px;transform:rotate(-2deg)}
+.dw-hero h1{font-size:clamp(58px,11vw,112px);line-height:.88;letter-spacing:-5px;font-weight:1000;margin:22px 0 17px}
+.dw-hero h1 span{display:inline-block;color:#f6535b;-webkit-text-stroke:2px #292538;text-shadow:0 5px 0 #292538;transform:rotate(-2deg)}
+.dw-hero>p{font-size:clamp(15px,2.5vw,20px);color:#6d6577;max-width:530px;margin:0 auto 24px;line-height:1.6}
+.dw-play{display:inline-flex;align-items:center;gap:14px;background:#ffd54c;color:#292538;border:3px solid #292538;border-radius:25px;box-shadow:0 6px 0 #292538;padding:14px 30px;text-decoration:none;font-size:20px;font-weight:1000;transition:transform .15s}
+.dw-play:hover{transform:translateY(-3px)}.dw-play span{font-size:25px}
+.dw-scene{position:relative;max-width:900px;height:clamp(220px,35vw,390px);margin:32px auto 10px;border:3px solid #292538;border-radius:30px;overflow:hidden;box-shadow:0 7px 0 #292538;background:#d7f1fa}
+#dwScene{width:100%;height:100%;display:block}.dw-scene-caption{position:absolute;bottom:13px;left:50%;transform:translateX(-50%) rotate(-2deg);background:#fff;border:2px solid #292538;border-radius:20px;padding:6px 15px;font-size:11px;font-weight:1000;letter-spacing:2px;white-space:nowrap}
+.home-page .counters{margin:25px 0 5px}.home-page .stat{background:#fff;border:3px solid #292538;box-shadow:0 4px 0 #292538;border-radius:17px}.home-page .stat b{color:#f6535b}
+.dw-section{text-align:center;padding:48px 0 30px}.dw-section h2{font-size:clamp(32px,5vw,48px);font-weight:1000;letter-spacing:-2px;margin:15px 0 3px}.dw-section>p{color:#777084;margin:0 0 23px}
+.dw-section .grid{margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:19px}
+.home-page .card{border:3px solid #292538;border-radius:23px;box-shadow:0 5px 0 #292538;padding:20px;transition:transform .18s,box-shadow .18s}
+.home-page .card:nth-child(3n+1){background:#ffedf0}.home-page .card:nth-child(3n+2){background:#e7f2ff}.home-page .card:nth-child(3n){background:#fff3c8}
+.home-page .card:hover{transform:translateY(-5px) rotate(-.5deg);border-color:#292538;box-shadow:0 8px 0 #292538}
+.home-page .card h3{font-weight:1000;font-size:20px}.home-page .card p{color:#686176}.home-page .pill{background:#fff;color:#292538;border:2px solid #292538}
+.dw-more{display:inline-block;margin-top:25px;padding:11px 20px;border:2px solid #292538;border-radius:18px;background:#e2f5d0;color:#292538;text-decoration:none;font-weight:1000;box-shadow:0 4px 0 #292538}
+.dw-latest{background:#fff1d7;border:3px solid #292538;border-radius:27px;padding:34px 20px;margin-top:30px;box-shadow:0 6px 0 #292538}
+.dw-cta{text-align:center;margin:48px 0 15px;padding:34px 15px;background:#e7f2ff;border:3px solid #292538;border-radius:28px;box-shadow:0 6px 0 #292538}
+.dw-cta h2{font-size:clamp(29px,5vw,46px);font-weight:1000;letter-spacing:-1.5px;margin:0}.dw-cta p{color:#6d6577;margin:7px 0 20px}
+.home-page footer.site{border-top:2px dashed #e2dcca;color:#797182}
+@media(max-width:650px){.dw-hero{padding-top:30px}.dw-hero h1{letter-spacing:-3px}.dw-scene{height:235px;border-radius:22px}.dw-section{padding:38px 0 25px}.dw-section .grid{grid-template-columns:1fr}.dw-latest{padding:27px 13px}}
