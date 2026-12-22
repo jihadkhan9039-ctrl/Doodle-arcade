@@ -1,28 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Doodle Arcade: Free Browser Games</title><meta name="description" content="Play free browser games: draw armies, run random animal battles and test your humanity."><meta name="theme-color" content="#fffcf2">
-<meta property="og:title" content="Doodle Arcade: Free Browser Games"><meta property="og:description" content="Play free browser games: draw armies, run random animal battles and test your humanity."><meta property="og:type" content="website">
+<title>Doodle Arcade | Play Free Games</title><meta name="description" content="Play free browser games on Doodle Arcade."><meta name="theme-color" content="#fffcf2">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/global.css"></head>
-<body class="home-page"><header class="site"><div class="wrap"><a class="logo" href="./">DOODLE <span>ARCADE!</span></a>
-<button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button><nav class="main" id="nav"><a href="./" class="on" aria-current="page">Home</a><a href="games/">Games</a><a href="about/">About</a><a href="statistics/">Statistics</a></nav></div></header>
+<body class="home-page"><header class="site"><div class="wrap"><a class="logo" href="./">DOODLE <span>ARCADE!</span></a><button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button><nav class="main" id="nav"><a href="./" class="on">Home</a><a href="games/">Games</a><a href="about/">About</a><a href="statistics/">Statistics</a></nav></div></header>
 <main><div class="wrap">
-<section class="home-hero">
- <span class="home-tag">★ YOUR LITTLE WORLD OF FUN ★</span>
- <h1>PLAY. DRAW.<br><span>GO WILD!</span></h1>
- <p>Jump into fun, quick and crazy browser games. Build your army, start a battle and challenge yourself!</p>
- <a class="btn home-play" href="games/">LET'S PLAY <span>➜</span></a>
- <div class="battle-art" aria-label="Red team versus blue team game illustration">
-  <div class="battle-team red-team"><span class="team-label">RED TEAM</span><span class="fighters">⚔️ 🛡️ 🏹</span></div>
-  <div class="battle-vs">VS</div>
-  <div class="battle-team blue-team"><span class="team-label">BLUE TEAM</span><span class="fighters">🛡️ ⚔️ 🏹</span></div>
-  <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✳</span>
- </div>
- <div class="counters" id="counters"><div class="stat"><b id="c-v">—</b><small>Total visitors</small></div><div class="stat"><b id="c-p">—</b><small>Games played</small></div></div>
-</section>
-<section class="blk home-games"><div class="home-section-head"><span class="home-tag">PICK YOUR FUN</span><h2>Featured Games <span>🎮</span></h2><p>Choose your game and let the fun begin.</p></div><div class="grid" data-games="featured"></div></section>
-<section class="blk home-games"><div class="home-section-head"><span class="home-tag">FRESH FROM THE ARCADE</span><h2>Recently Added <span>✨</span></h2></div><div class="grid" data-games="recent"></div></section>
-<section class="blk home-games"><div class="home-section-head"><span class="home-tag">PLAYER FAVOURITES</span><h2>Popular Games <span>🏆</span></h2></div><div class="grid" data-games="popular"></div></section>
-<section class="home-bottom"><div><span class="home-tag">NO DOWNLOAD. NO SIGN-UP.</span><h2>Ready to play?</h2><p>Your next favourite game is just one tap away.</p></div><a class="btn home-play" href="games/">EXPLORE ALL GAMES ➜</a></section>
-</div></main>
-<footer class="site"><div class="wrap"><nav><a href="./">Home</a><a href="games/">Games</a><a href="about/">About</a><a href="statistics/">Statistics</a></nav><div>© 2026 Doodle Arcade. Free browser games.</div></div></footer>
-<script src="js/app.js"></script><script src="js/games.js"></script></body></html>
+<section class="dw-hero"><span class="dw-tag">WELCOME TO DOODLE ARCADE</span><h1>DRAW YOUR<br><span>OWN FUN!</span></h1><p>Pick your game, build your world and jump into the action. Free games, instant fun!</p><a class="dw-play" href="games/">PLAY NOW <span>➜</span></a><div class="dw-scene"><canvas id="dwScene" aria-label="Animated cartoon game characters"></canvas><div class="dw-scene-caption">CREATE • PLAY • REPEAT</div></div>
+<div class="counters" id="counters"><div class="stat"><b id="c-v">—</b><small>Total visitors</small></div><div class="stat"><b id="c-p">—</b><small>Games played</small></div></div></section>
+<section class="dw-section"><span class="dw-tag">CHOOSE YOUR ADVENTURE</span><h2>Explore Games</h2><p>Which one will you play today?</p><div class="grid" data-games="featured"></div><a class="dw-more" href="games/">VIEW ALL GAMES ➜</a></section>
+<section class="dw-section dw-latest"><span class="dw-tag">MORE FUN AHEAD</span><h2>Recently Added</h2><div class="grid" data-games="recent"></div></section>
+<section class="dw-section"><span class="dw-tag">MOST PLAYED</span><h2>Player Favourites</h2><div class="grid" data-games="popular"></div></section>
+<section class="dw-cta"><h2>LET THE GAMES BEGIN!</h2><p>No downloads. No sign-ups. Just play.</p><a class="dw-play" href="games/">EXPLORE GAMES ➜</a></section>
+</div></main><footer class="site"><div class="wrap"><nav><a href="./">Home</a><a href="games/">Games</a><a href="about/">About</a><a href="statistics/">Statistics</a></nav><div>© 2026 Doodle Arcade. Free browser games.</div></div></footer>
+<script src="js/app.js"></script><script src="js/art.js"></script><script src="js/games.js"></script><script src="js/home-landing.js"></script></body></html>
