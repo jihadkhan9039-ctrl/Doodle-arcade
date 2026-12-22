@@ -1414,6 +1414,8 @@ $("audio").onclick=()=>{
  }
 };
 
+$("expand").onclick=async()=>{try{if(!document.fullscreenElement){await $("gamePage").requestFullscreen();}else{await document.exitFullscreen();}}catch(e){notify("Fullscreen is not supported in this browser");}};
+document.addEventListener("fullscreenchange",()=>{$("expand").textContent=document.fullscreenElement?"⤢":"⛶";});
 $("help").onclick=()=>{
 
  if(mode==="run"){
