@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Doodle Wars: Red vs Blue Army Battle | Play Free</title>
+<meta name="description" content="Draw your cartoon army, pick Red or Blue side and watch the battle.">
+<meta name="theme-color" content="#fffcf2"><link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/animal-battle.css"></head><body>
+<div id="landing" hidden><canvas id="demo"></canvas><div id="preview"></div><button id="play"></button><button id="navPlay"></button><button id="playBottom"></button><button id="download"></button></div>
+<div id="gamePage">
+
+ <div class="gameHeader">
+
+  <button class="brand" id="home">
+   DOODLE <span>WARS!</span>
+  </button>
+
+  <div class="row">
+
+   <a class="icon" href="random-battle.html" style="width:auto;padding:0 12px;font-size:13px;font-weight:900;text-decoration:none;color:inherit" aria-label="Random Battle mode">Random Battle</a>
+
+   <button class="icon" id="audio"
+   aria-label="Toggle sound"></button>
+
+   <button class="icon" id="help"
+   aria-label="Instructions">?</button>
+
+  </div>
+
+ </div>
+
+ <div class="score">
+
+  <div class="red">
+   Red Team <strong id="red">0</strong>
+  </div>
+
+  <span>VS</span>
+
+  <div class="blue">
+   Blue Team <strong id="blue">0</strong>
+  </div>
+
+ </div>
+
+ <div id="field">
+
+  <canvas id="battle"></canvas>
+
+  <div id="hint">
+   <b>Draw your army!</b>
+   Drag on either side to deploy fighters.
+  </div>
+
+  <div class="tools">
+
+   <button class="icon active" id="draw"
+   aria-label="Draw"></button>
+
+   <button class="icon" id="eraser"
+   aria-label="Erase"></button>
+
+   <button class="icon" id="clear"
+   aria-label="Clear"></button>
+
+   <button class="icon" id="random"
+   aria-label="Random battle"></button>
+
+   <button class="icon" id="undo"
+   aria-label="Undo"></button>
+
+  </div>
+
+  <div id="notice" role="status"></div>
+
+ </div>
+
+ <div style="text-align:center;padding:5px 10px 0;background:#fff"><input id="pname" placeholder="Your name (optional)" autocomplete="nickname" style="font:inherit;font-size:14px;padding:7px 12px;border:2px solid #e8e5ef;border-radius:12px;width:min(260px,90%);text-align:center"></div>
+
+ <div class="actions">
+
+  <button class="icon" id="reset"
+  aria-label="Reset"></button>
+
+  <button class="sketch" id="start">
+   START
+  </button>
+
+  <button class="icon" id="speed">1×</button>
+
+ </div>
+
+ <div class="drawer">
+
+  <div id="tabs"></div>
+  <div id="palette"></div>
+  <div id="info"></div>
+
+ </div>
+
+</div>
+
+<div id="result" class="overlay" hidden>
+
+ <div class="dialog sketch">
+
+  <canvas id="champion" width="220" height="170"
+  style="width:130px;height:100px"></canvas>
+
+  <h2 id="winner"></h2>
+
+  <p id="summary"></p>
+
+  <button class="primary" id="again">
+   Battle Again
+  </button>
+
+  <button id="edit">Edit Formation</button>
+
+  <button id="new">New Battlefield</button>
+
+  <button id="backHome">Main Menu</button>
+
+ </div>
+
+</div>
+
+<div class="overlay" id="instructions" hidden>
+
+ <div class="dialog sketch">
+
+  <h2>How to play</h2>
+
+  <p>
+   Choose a fighter from the bottom menu.
+   <br><br>
+   Draw on the left for Red Team and
+   on the right for Blue Team.
+   <br><br>
+   Add terrain for special effects.
+   Press START to begin.
+   <br><br>
+   Use the eraser to remove units, or
+   use the dice for a random battle.
+   <br><br>
+   Maximum 70 fighters per team.
+  </p>
+
+  <button class="primary" id="closeHelp">
+   Got it!
+  </button>
+
+ </div>
+
+</div>
+
+<script src="../js/app.js"></script>
+<script src="../js/art.js"></script>
+<script src="../js/animal-battle.js"></script>
+</body></html>

@@ -1,0 +1,5 @@
+[
+{"slug":"animal-battle","title":"Doodle Wars","icon":"⚔️","tag":"Strategy","desc":"Draw a Red vs Blue army of cartoon fighters, animals and monsters, then watch the battle.","url":"games/animal-battle.html","added":"2026-01-01","featured":true},
+{"slug":"random-battle","title":"Random Battle","icon":"🎲","tag":"Tournament","desc":"Pick 2–20 animals and fighters, then watch a random knockout tournament.","url":"games/random-battle.html","added":"2026-12-22","featured":true},
+{"slug":"not-a-robot","title":"I'm Not a Robot","icon":"🤖","tag":"Puzzle","desc":"Five CAPTCHA-style challenges. Find out your (entertainment-only) Human Score.","url":"games/not-a-robot.html","added":"2026-12-22","featured":true}
+]
