@@ -1,9 +1,9 @@
 {
-  // Cloudflare Pages project with a D1 binding. Replace database_id after creating the database.
+  // Cloudflare Pages project with a D1 binding.
   "name": "doodle-arcade",
   "compatibility_date": "2026-12-01",
   "pages_build_output_dir": "public",
   "d1_databases": [
-    { "binding": "DB", "database_name": "doodle-arcade-db", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "doodle-arcade-db", "database_id": "4fa87e7c-11c3-4b61-9d32-7acada8900b5", "migrations_dir": "migrations" }
   ]
 }
